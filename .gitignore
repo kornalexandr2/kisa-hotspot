@@ -1,0 +1,31 @@
+# Build output
+/bin/
+/obj/
+/build/
+/out/
+/artifacts/
+/publish/
+**/bin/
+**/obj/
+**/TestResults/
+*.nupkg
+*.snupkg
+*.pdb
+
+# IDE / editors
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userprefs
+*.swp
+*~
+
+# Logs / temp
+*.log
+*.tmp
+*.temp
+Thumbs.db
+Desktop.ini
+.DS_Store

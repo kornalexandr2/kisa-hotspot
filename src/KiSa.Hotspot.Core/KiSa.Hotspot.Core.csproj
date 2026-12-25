@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NoWarn>$(NoWarn);SYSLIB0057;CS8618;CS8625;CS8600;CS8601;CS8602;CS8603;CS8604;CS8619;CS8620;CS8629;CS8765;CS8767;CS8768;CS8769;CS8766</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="ThirdParty\ndisapi\x64\ndisapi.dll" CopyToOutputDirectory="PreserveNewest" Link="ndisapi.dll" />
+  </ItemGroup>
+
+</Project>

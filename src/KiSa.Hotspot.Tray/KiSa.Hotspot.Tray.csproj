@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>..\..\assets\app.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\assets\app-on.ico" LogicalName="KiSa.Hotspot.Tray.app-on.ico" />
+    <EmbeddedResource Include="..\..\assets\app-off.ico" LogicalName="KiSa.Hotspot.Tray.app-off.ico" />
+    <EmbeddedResource Include="..\..\assets\busy\*.ico" LogicalName="KiSa.Hotspot.Tray.busy.%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\KiSa.Hotspot.Core\KiSa.Hotspot.Core.csproj" />
+  </ItemGroup>
+
+</Project>
