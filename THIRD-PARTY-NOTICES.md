@@ -7,14 +7,17 @@ own licenses.
 ## Windows Packet Filter (WinpkFilter)
 
 - Vendor: NT Kernel Resources
+- NT Kernel website: <https://www.ntkernel.com/>
 - Product page: <https://www.ntkernel.com/windows-packet-filter/>
 - Licensing: <https://ntkernel.com/windows-packet-filter/licensing>
 
 The WinpkFilter kernel driver (`ndisrd.sys`, service `ndisrd`) is **not** included in this
-repository or in release packages. If WinpkFilter is needed (for example, when the upstream adapter
-has more than one IPv4 address), the user installs it separately from NT Kernel and accepts the
-NT Kernel license terms. NT Kernel's free license is intended for personal, non-commercial use and
-evaluation; commercial use or redistribution of the driver requires a license from NT Kernel.
+repository or in release packages. **For a typical simple network setup with a single IPv4 address
+on the upstream adapter, WinpkFilter is not required.** When the upstream adapter has more than one
+IPv4 address, **installing the third-party WinpkFilter driver is required**: the user installs it
+separately from NT Kernel and accepts the NT Kernel license terms. NT Kernel's free license is
+intended for personal, non-commercial use and evaluation; commercial use or redistribution of the
+driver requires a license from NT Kernel.
 
 ## NDISAPI / NDISAPI.NET
 

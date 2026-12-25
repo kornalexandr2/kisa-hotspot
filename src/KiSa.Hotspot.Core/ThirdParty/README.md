@@ -9,5 +9,9 @@ This folder contains user-mode components of the open-source NDISAPI SDK, licens
   Copyright (c) 2018 Vadim Smirnov).
 
 These files are user-mode components only. The Windows Packet Filter kernel driver
-(`ndisrd.sys`) is **not** included in this repository or in release packages: the user installs
-it separately from NT Kernel Resources and accepts the NT Kernel license terms.
+(`ndisrd.sys`, WinpkFilter by NT Kernel) is **not** included in this repository or in release
+packages. For a typical simple network setup with a single IPv4 address on the upstream adapter,
+WinpkFilter is **not required**. When the upstream adapter has more than one IPv4 address,
+**installing the third-party WinpkFilter driver is required**: the user installs it separately from
+NT Kernel (<https://www.ntkernel.com/windows-packet-filter/>, <https://www.ntkernel.com/>) and
+accepts the NT Kernel license terms (<https://ntkernel.com/windows-packet-filter/licensing>).
